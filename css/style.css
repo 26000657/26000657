@@ -1,0 +1,29 @@
+/* Giai đoạn 1: CSS nền tảng, chưa triển khai nhận diện thẩm mỹ cuối cùng. */
+:root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #202820; background: #f7f8f6; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.65; }
+a { color: inherit; }
+.site-header { display:flex; justify-content:space-between; align-items:center; gap:24px; padding:18px max(5vw, 20px); background:#fff; border-bottom:1px solid #ddd; }
+.brand { font-weight:700; text-decoration:none; letter-spacing:.06em; }
+nav { display:flex; flex-wrap:wrap; gap:18px; }
+nav a { text-decoration:none; }
+.container { width:min(100% - 40px, 980px); margin:48px auto; }
+.hero { padding:48px 0; border-bottom:1px solid #ddd; margin-bottom:36px; }
+.eyebrow { font-size:.8rem; font-weight:700; letter-spacing:.12em; color:#397451; }
+h1 { line-height:1.2; font-size:clamp(2rem, 5vw, 3.4rem); }
+h2 { margin-top:36px; }
+.cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; }
+.card { display:block; padding:20px; background:#fff; border:1px solid #ddd; border-radius:8px; text-decoration:none; }
+.card:hover { border-color:#397451; }
+.text-link { font-weight:700; color:#286b48; }
+.site-footer { padding:24px 5vw; border-top:1px solid #ddd; color:#666; text-align:center; }
+.content-section { padding:24px 0; border-bottom:1px solid #e2e5e1; }
+.project-list { display:grid; gap:12px; }
+.project-item { padding:16px; background:#fff; border:1px solid #ddd; border-radius:8px; }
+.project-item a { font-weight:700; }
+.placeholder { color:#666; }
+@media (max-width:700px) {
+  .site-header { align-items:flex-start; flex-direction:column; }
+  .cards { grid-template-columns:1fr; }
+  .container { margin:28px auto; }
+}
