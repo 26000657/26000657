@@ -767,3 +767,28 @@ header nav a[aria-current] { background:#c8e0fa;color:#082b50; }
  .reading .page:has(> .pdf-box) .pdf-actions { width:100%; }
  .reading .page:has(> .pdf-box) .report h2 { padding:12px; font-size:20px; }
 }
+
+/* A11.1 — Shared header and footer */
+#site > header.wrap {width:100%;padding:18px max(5%,calc((100% - 1190px)/2));background:#f8fbff;border-bottom:1px solid #b3cde8;gap:16px}
+#site > header .brand {font-size:19px;letter-spacing:.03em;line-height:1.3}
+#site > header .brand small {display:block;font:10px/1.5 Arial,sans-serif;letter-spacing:.08em;color:#365571;margin-top:4px}
+#site > header nav {gap:6px}
+#site > header nav a {background:transparent;border-color:transparent;padding:10px 12px}
+#site > header nav a[aria-current] {background:#185da4;color:white;border-color:#185da4}
+#site > footer.wrap {width:100%;padding:42px max(5%,calc((100% - 1190px)/2)) 22px;background:#082b50;color:#e5f1ff;display:grid;grid-template-columns:1.2fr 1.2fr 1fr;align-items:start;gap:28px}
+#site > footer p {color:#c4dbf3;line-height:1.7;margin:10px 0}
+#site > footer strong {color:white;font-size:16px}
+#site > footer nav {display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+#site > footer nav a {background:transparent;color:#e5f1ff;border:0;min-height:44px;padding:8px 0}
+#site > footer nav a:hover {color:white;text-decoration:underline}
+.tech-tags {display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tech-tags span {border:1px solid #5793d2;border-radius:6px;padding:4px 8px;font-size:12px}
+#site > footer .footer-bottom {grid-column:1/-1;border-top:1px solid #365571;padding-top:18px;max-width:none}
+@media(max-width:760px){
+#site > header.wrap {justify-content:center;padding:16px 3%;gap:12px}
+#site > header nav {width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+#site > header nav a {font-size:12px;padding:8px 3px}
+#site > footer.wrap {grid-template-columns:1fr;gap:20px;padding:30px 6% 20px}
+#site > footer nav {display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}
+#site > footer nav strong {grid-column:1/-1}
+}

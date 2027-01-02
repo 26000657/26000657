@@ -9,7 +9,7 @@ async function loadPartial(host) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
-    const res = await fetch(`${root}partials/${partial}.html`, { signal: controller.signal });
+    const res = await fetch(`${root}partials/${partial}.html?v=A11.1`, { signal: controller.signal });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const tpl = document.createElement("template");
     tpl.innerHTML = await res.text();
@@ -38,7 +38,7 @@ function markCurrent() {
       : page === "projects.html" || page.startsWith("task-")
         ? "projects.html"
         : page === "about.html" ? "about.html" : "index.html";
-  document.querySelectorAll("header a").forEach((a) => {
+  document.querySelectorAll("header nav a").forEach((a) => {
     if (a.pathname.endsWith("/" + key))
       a.setAttribute("aria-current", page.startsWith("task-") ? "true" : "page");
   });
