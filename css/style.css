@@ -706,3 +706,15 @@ html:has(#report-menu[open]){overflow:hidden}
  .reading .pager a{flex:1 1 100%}
  #report-menu{right:10px;width:calc(100vw - 20px);bottom:calc(10px + env(safe-area-inset-bottom))}
 }
+
+.personal-quote {
+  max-width: 55ch;
+  margin: 0 0 32px;
+  padding: 4px 0 4px 20px;
+  border-left: 3px solid var(--a);
+  color: #c2e6ff;
+  font: 700 clamp(18px, 2vw, 24px)/1.55 M, Arial, sans-serif;
+}
+@media (max-width: 600px) {
+  .profile { justify-content: center; }
+}
