@@ -1,38 +1,350 @@
 <!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio cá nhân – giới thiệu, dự án học tập và quá trình phát triển kỹ năng.">
-  <title>Portfolio cá nhân</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header class="site-header" data-partial="header" data-root="">
-    <a class="brand" href="index.html">MY PORTFOLIO</a>
-    <nav aria-label="Điều hướng chính">
-      <a href="pages/about.html">Giới thiệu</a>
-      <a href="pages/projects.html">Dự án</a>
-      <a href="pages/summary.html">Tổng kết</a>
-    </nav>
-  </header>
-  <main class="container">
-    <section class="hero">
-      <p class="eyebrow">PORTFOLIO CÁ NHÂN</p>
-      <h1>Xin chào, mình là [Tên của bạn].</h1>
-      <p>Đây là nơi lưu trữ các bài tập, sản phẩm và quá trình học tập của mình.</p>
-      <a class="text-link" href="pages/projects.html">Xem các dự án →</a>
-    </section>
-    <section>
-      <h2>Nội dung chính</h2>
-      <div class="cards">
-        <a class="card" href="pages/about.html"><h3>Giới thiệu</h3><p>Thông tin, mục tiêu và định hướng học tập.</p></a>
-        <a class="card" href="pages/projects.html"><h3>Dự án</h3><p>Sáu nhiệm vụ trong học phần.</p></a>
-        <a class="card" href="pages/summary.html"><h3>Tổng kết</h3><p>Đánh giá quá trình và bài học rút ra.</p></a>
-      </div>
-    </section>
-  </main>
-<footer class="site-footer" data-partial="footer" data-root=""><p>© 2027 [Tên của bạn] · Portfolio cá nhân</p></footer>
-  <script src="js/main.js" defer></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio cá nhân – giới thiệu, dự án học tập và quá trình phát triển kỹ năng."
+    />
+    <title>Portfolio cá nhân</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/orbit.js" defer></script>
+  </head>
+  <body>
+    <div id="site" class="home">
+      <a class="skip" href="#main">Đến nội dung</a>
+      <header class="wrap" data-partial="header" data-root="">
+        <a href="index.html" class="brand"
+          ><svg
+            width="37"
+            height="37"
+            viewBox="-22 -22 44 44"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <ellipse rx="20" ry="7" transform="rotate(-36)" />
+            <ellipse rx="20" ry="7" transform="rotate(36)" />
+            <circle r="3" fill="currentColor" /></svg
+          >HUS / Portfolio</a
+        >
+        <nav aria-label="Điều hướng chính">
+          <a href="pages/about.html">Giới thiệu</a><a href="pages/projects.html">Dự án (06)</a
+          ><a href="pages/summary.html">Tổng kết</a>
+        </nav>
+      </header>
+      <main id="main">
+        <div class="hero" id="intro" style="scroll-margin-top: 70px">
+          <div class="wrap lead">
+            <div class="intro">
+              <div class="tag">VNU–HUS &nbsp; / &nbsp; 2026–2027</div>
+              <h1>Hồ sơ <span>năng lực số</span></h1>
+              <p>
+                Hành trình học tập qua 6 bài thực hành của học phần Nhập môn công nghệ số và ứng dụng trí
+                tuệ nhân tạo.
+              </p>
+              <div class="who">
+                <div><strong>Sinh viên VNU–HUS</strong><br />Công nghệ kỹ thuật hạt nhân</div>
+              </div>
+              <div class="flex">
+                <a class="cta" href="#projects">Khám phá 6 bài tập　↘</a
+                ><a href="pages/summary.html">Tổng kết　→</a>
+              </div>
+            </div>
+            <div>
+              <div class="art" role="group" aria-label="Sáu bài tập trên ba quỹ đạo">
+                <svg class="sky" viewBox="-250 -250 500 500" aria-hidden="true">
+                  <image
+                    href="assets/images/orbit-stars.svg"
+                    x="-250"
+                    y="-250"
+                    width="500"
+                    height="500"
+                  />
+                  <defs>
+                    <linearGradient id="shine">
+                      <stop stop-color="#43e9ff" />
+                      <stop offset=".5" stop-color="#597dff" />
+                      <stop offset="1" stop-color="#ba96ff" />
+                    </linearGradient>
+                    <g id="ring" fill="none" stroke="url(#shine)">
+                      <ellipse rx="198" ry="139" opacity=".85" />
+                      <ellipse rx="201" ry="142" opacity=".32" stroke-width=".7" />
+                      <ellipse rx="195" ry="136" stroke-dasharray="1 6" opacity=".48" />
+                    </g>
+                  </defs>
+                  <circle
+                    r="228"
+                    fill="none"
+                    stroke="#78b6ff"
+                    stroke-dasharray="1 8"
+                    stroke-width="4"
+                    opacity=".32"
+                  />
+                  <circle r="96" fill="none" stroke="#56efeb" stroke-dasharray="2 5" opacity=".5" />
+                  <use href="#ring" />
+                  <use href="#ring" transform="rotate(60)" />
+                  <use href="#ring" transform="rotate(120)" />
+                </svg>
+                <div class="avatar">
+                  <!-- Thay strong bằng ảnh chân dung theo HUONG-DAN-A5.md --><strong>HUS</strong>
+                </div>
+                <a
+                  class="node"
+                  href="pages/projects/task-01.html"
+                  aria-label="Bài 01 · Quản lý tệp và thư mục"
+                  style="--t: #65fff1; left: 37.625%; top: 13.2%"
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M2 7V4h8l3 3h9v13H2Z M2 10h20" /></svg
+                  ><span>01</span></a
+                ><a
+                  class="node"
+                  href="pages/projects/task-02.html"
+                  aria-label="Bài 02 · Tìm kiếm và đánh giá thông tin"
+                  style="--t: #90bcff; left: 75.682%; top: 20.882%"
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M16 16l6 6 M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M7 10l2 2 4-4" /></svg
+                  ><span>02</span></a
+                ><a
+                  class="node"
+                  href="pages/projects/task-03.html"
+                  aria-label="Bài 03 · Viết Prompt hiệu quả"
+                  style="--t: #ccabff; left: 88.058%; top: 57.683%"
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M2 4h20v13H10l-6 4v-4H2Z M7 8l3 3-3 3 M13 14h4" /></svg
+                  ><span>03</span></a
+                ><a
+                  class="node"
+                  href="pages/projects/task-04.html"
+                  aria-label="Bài 04 · Hợp tác trực tuyến"
+                  style="--t: #65fff1; left: 62.375%; top: 86.8%"
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M2 21a9 8 0 0 1 18 0 M18 4q6 3 0 7 M19 14q4 2 4 6"
+                    /></svg
+                  ><span>04</span></a
+                ><a
+                  class="node"
+                  href="pages/projects/task-05.html"
+                  aria-label="Bài 05 · Sáng tạo nội dung với AI"
+                  style="--t: #90bcff; left: 24.318%; top: 79.118%"
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M10 3Q11 11 19 12Q11 13 10 22Q9 13 1 12Q9 11 10 3Z M19 1v6M16 4h6 M20 17v5M17.5 19.5h5"
+                    /></svg
+                  ><span>05</span></a
+                ><a
+                  class="node"
+                  href="pages/projects/task-06.html"
+                  aria-label="Bài 06 · AI có trách nhiệm"
+                  style="--t: #ccabff; left: 11.942%; top: 42.317%"
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 2L3 5v6q0 7 9 11 9-4 9-11V5Z M8 11l3 3 5-6" /></svg
+                  ><span>06</span></a
+                >
+              </div>
+              <div class="reader">
+                <button id="pause" hidden aria-label="Dừng quay"></button
+                ><span id="label">Chọn một biểu tượng để xem bài</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="wrap block">
+          <small>01 &nbsp; / &nbsp; Giới thiệu</small>
+          <h2>Mục tiêu & định hướng</h2>
+          <div class="cards">
+            <article class="card">
+              <em>01.1</em>
+              <h3>Mục tiêu ngắn hạn</h3>
+              <p>Kỹ năng cần rèn trong năm học đầu tiên.</p>
+            </article>
+            <article class="card">
+              <em>01.2</em>
+              <h3>Định hướng dài hạn</h3>
+              <p>Hướng ứng dụng công nghệ số trong ngành kỹ thuật hạt nhân.</p>
+            </article>
+            <article class="card">
+              <em>01.3</em>
+              <h3>Phong cách làm việc</h3>
+              <p>Cách học, kiểm chứng thông tin và phối hợp với nhóm.</p>
+            </article>
+          </div>
+          <a class="more" href="pages/about.html">Giới thiệu chi tiết →</a>
+        </section>
+        <section class="wrap block split">
+          <div>
+            <small>02 &nbsp; / &nbsp; Portfolio</small>
+            <h2>Mục đích của hồ sơ</h2>
+          </div>
+          <p>
+            Hồ sơ tập hợp sáu bài thực hành để người đọc có thể theo dõi cách thực hiện, đối chiếu minh
+            chứng và xem lại những bài học rút ra qua từng dự án.
+          </p>
+        </section>
+        <section id="projects" class="wrap block">
+          <small>03 &nbsp; / &nbsp; Dự án</small>
+          <h2>Sáu bài thực hành</h2>
+          <div class="cards" id="tasks">
+            <a class="card" href="pages/projects/task-01.html"
+              ><b>↗</b
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2 7V4h8l3 3h9v13H2Z M2 10h20" /></svg
+              ><em>Bài 01</em>
+              <h3>Quản lý tệp và thư mục</h3></a
+            ><a class="card" href="pages/projects/task-02.html"
+              ><b>↗</b
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M16 16l6 6 M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0 M7 10l2 2 4-4" /></svg
+              ><em>Bài 02</em>
+              <h3>Tìm kiếm và đánh giá thông tin</h3></a
+            ><a class="card" href="pages/projects/task-03.html"
+              ><b>↗</b
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2 4h20v13H10l-6 4v-4H2Z M7 8l3 3-3 3 M13 14h4" /></svg
+              ><em>Bài 03</em>
+              <h3>Viết Prompt hiệu quả</h3></a
+            ><a class="card" href="pages/projects/task-04.html"
+              ><b>↗</b
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M2 21a9 8 0 0 1 18 0 M18 4q6 3 0 7 M19 14q4 2 4 6"
+                /></svg
+              ><em>Bài 04</em>
+              <h3>Hợp tác trực tuyến</h3></a
+            ><a class="card" href="pages/projects/task-05.html"
+              ><b>↗</b
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M10 3Q11 11 19 12Q11 13 10 22Q9 13 1 12Q9 11 10 3Z M19 1v6M16 4h6 M20 17v5M17.5 19.5h5"
+                /></svg
+              ><em>Bài 05</em>
+              <h3>Sáng tạo nội dung với AI</h3></a
+            ><a class="card" href="pages/projects/task-06.html"
+              ><b>↗</b
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 2L3 5v6q0 7 9 11 9-4 9-11V5Z M8 11l3 3 5-6" /></svg
+              ><em>Bài 06</em>
+              <h3>AI có trách nhiệm</h3></a
+            >
+          </div>
+          <a class="more" href="pages/projects.html">Xem danh sách dự án →</a>
+        </section>
+        <section id="summary" class="wrap block">
+          <small>04 &nbsp; / &nbsp; Tổng kết</small>
+          <h2>Nhìn lại hành trình</h2>
+          <p>Kỹ năng đã học, khó khăn trong quá trình thực hành và cách áp dụng vào chuyên ngành.</p>
+          <a class="cta" href="pages/summary.html">Xem trang tổng kết →</a>
+        </section>
+      </main>
+      <footer class="wrap" data-partial="footer" data-root="">
+        <div>
+          <strong>HUS / Portfolio</strong>
+          <p>© 2027 · Công nghệ kỹ thuật hạt nhân</p>
+        </div>
+        <nav aria-label="Điều hướng cuối trang">
+          <a href="pages/about.html">Giới thiệu</a><a href="pages/projects.html">Dự án</a
+          ><a href="pages/summary.html">Tổng kết</a><a href="#site">Lên đầu ↑</a>
+        </nav>
+      </footer>
+    </div>
+  </body>
 </html>
