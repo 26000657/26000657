@@ -744,3 +744,26 @@ header nav a[aria-current] { background:#c8e0fa;color:#082b50; }
 .jump-head { background:#082b50; }
 .jump-button:hover { background:#082b50; }
 :focus-visible { outline-color:#185da4; }
+
+/* A10 — Editorial task layout; scoped to the six report pages */
+.reading .page:has(> .pdf-box) { max-width:980px; padding-block:clamp(24px,5vw,64px); }
+.reading .page:has(> .pdf-box) > .eyebrow { margin:0; padding:16px 24px 0; background:#fff; border-radius:20px 20px 0 0; font-weight:bold; }
+.reading .page:has(> .pdf-box) > h1 { position:relative; isolation:isolate; overflow:hidden; margin:0 0 18px; padding:16px 24px 52px; border-radius:0 0 20px 20px; background:#fff; color:#082b50; font-size:clamp(29px,4.6vw,54px); text-align:left; line-height:1.15; }
+.reading .page:has(> .pdf-box) > h1::after { content:""; position:absolute; z-index:-1; inset:auto -10% -45px 15%; height:80px; border-radius:50% 50% 0 0; background:#a8cef4; box-shadow:0 -12px 0 #e5f1ff; transform:rotate(-4deg); }
+.reading .page:has(> .pdf-box) .pdf-box { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; margin:0 0 18px; background:white; border-radius:16px; padding:18px 22px; }
+.reading .page:has(> .pdf-box) .pdf-status { font-weight:bold; color:#082b50; }
+.reading .page:has(> .pdf-box) .report { background:white; padding:clamp(18px,4vw,48px); border:1px solid #c7dcef; border-radius:20px; box-shadow:0 8px 30px #185da40a; min-width:0; }
+.reading .page:has(> .pdf-box) .report .cover { background:#edf5ff; border-radius:12px; padding:18px; margin:0 0 24px; }
+.reading .page:has(> .pdf-box) .report h2 { background:#e5f1ff; border:0; border-left:4px solid #185da4; border-radius:0 12px 12px 0; padding:16px; margin:38px 0 20px; line-height:1.35; }
+.reading .page:has(> .pdf-box) .report .toc { background:#f4f9ff; margin:24px 0; }
+.reading .page:has(> .pdf-box) .report .proof { border:1px solid #d5e5f5; background:#f7fbff; border-radius:12px; padding:8px; }
+.reading .page:has(> .pdf-box) .report p:has(> .proof + .proof) { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-start; }
+.reading .page:has(> .pdf-box) .report p:has(> .proof + .proof) > .proof { flex:1 1 220px; min-width:0; margin:0; }
+.reading .page:has(> .pdf-box) .report p:has(> em:only-child) { text-align:center; color:#365571; font-size:.9em; }
+.reading .page:has(> .pdf-box) .pager { border:0; gap:10px; }
+@media(max-width:650px) {
+ .reading .page:has(> .pdf-box) { width:94%; }
+ .reading .page:has(> .pdf-box) .report { padding:16px; font-size:16px; }
+ .reading .page:has(> .pdf-box) .pdf-actions { width:100%; }
+ .reading .page:has(> .pdf-box) .report h2 { padding:12px; font-size:20px; }
+}
