@@ -77,3 +77,65 @@ markCurrent();
 if (location.protocol !== "file:" && window.AbortController)
   document.querySelectorAll("[data-partial]").forEach(loadPartial);
 document.querySelectorAll(".pdf-box").forEach(checkPdf);
+
+// Dùng lại các đề mục HTML có sẵn để menu luôn khớp với báo cáo.
+function setupReportMenu() {
+  const toc = document.querySelector(".report .toc");
+  if (!toc || !window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
+
+  const sections = [...toc.querySelectorAll('a[href^="#"]')]
+    .map(link => ({ link, heading: document.getElementById(link.hash.slice(1)) }))
+    .filter(item => item.heading);
+  if (!sections.length) return;
+
+  const title = toc.querySelector("summary").textContent;
+  const trigger = document.createElement("button");
+  trigger.className = "jump-button";
+  trigger.title = title;
+  trigger.setAttribute("aria-label", title);
+  trigger.setAttribute("aria-haspopup", "dialog");
+  trigger.setAttribute("aria-controls", "report-menu");
+  trigger.innerHTML = `<svg aria-hidden="true" viewBox="0 0 24 18" width="23" height="18"
+    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M2 3h1m5 0h14M2 9h1m5 0h14M2 15h1m5 0h14"/></svg>Mục lục`;
+
+  const panel = document.createElement("dialog");
+  panel.id = "report-menu";
+  panel.setAttribute("aria-labelledby", "jump-title");
+  panel.innerHTML = `<div class="jump-head"><strong id="jump-title"></strong>
+    <button type="button" aria-label="Đóng mục lục" autofocus>×</button></div>
+    <div class="jump-links"></div>`;
+  panel.querySelector("strong").textContent = title;
+  const list = panel.querySelector(".jump-links");
+  const items = sections.map(({ link, heading }) => {
+    const item = link.cloneNode(true);
+    heading.tabIndex = -1;
+    item.addEventListener("click", event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      panel.close();
+      heading.focus({ preventScroll: true });
+    });
+    list.append(item);
+    return item;
+  });
+  trigger.onclick = () => {
+    let active = -1;
+    sections.forEach(({heading}, i) => {
+      if (heading.getBoundingClientRect().top <= window.innerHeight * 0.32) active = i;
+      items[i].removeAttribute("aria-current");
+    });
+    if (active >= 0) items[active].setAttribute("aria-current", "location");
+    panel.showModal();
+    list.scrollTop = 0;
+    if (active >= 0) items[active].scrollIntoView({block:"nearest"});
+  };
+  panel.querySelector("button").onclick = () => panel.close();
+  panel.onclick = event => {
+    if (event.target !== panel) return;
+    const rect = panel.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right ||
+        event.clientY < rect.top || event.clientY > rect.bottom) panel.close();
+  };
+  document.body.append(trigger, panel);
+}
+setupReportMenu();
