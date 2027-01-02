@@ -43,29 +43,143 @@
               <a href="../../docs/reports/task-03.pdf" download>Tải PDF</a>
             </p>
           </div>
-          <section class="content-section">
-            <h2>1. Mục tiêu</h2>
-            <p class="placeholder">[Bài tập này nhằm giải quyết vấn đề gì?]</p>
-          </section>
-          <section class="content-section">
-            <h2>2. Công cụ sử dụng</h2>
-            <p class="placeholder">[Liệt kê công cụ và phiên bản nếu cần.]</p>
-          </section>
-          <section class="content-section">
-            <h2>3. Quy trình thực hiện</h2>
-            <p class="placeholder">[Mô tả các bước thực tế đã thực hiện.]</p>
-          </section>
-          <section class="content-section">
-            <h2>4. Sản phẩm và minh chứng</h2>
-            <p class="placeholder">[Chèn hình ảnh, liên kết hoặc tệp sản phẩm.]</p>
-            <!-- Khi có ảnh thật: bỏ chú thích, sửa tên file, mô tả và chú thích.
-<figure class="evidence"><img src="../../assets/images/projects/task-03/anh-01.jpg" alt="MÔ TẢ ẢNH" loading="lazy"><figcaption>CHÚ THÍCH</figcaption></figure>
--->
-          </section>
-          <section class="content-section">
-            <h2>5. Đánh giá và bài học</h2>
-            <p class="placeholder">[Nêu kết quả, hạn chế và điều rút ra.]</p>
-          </section>
+          <article class="report"><div class="cover"><p><strong>BÁO CÁO</strong></p>
+<p><strong>KỸ THUẬT XÂY DỰNG PROMPT HIỆU QUẢ<br />
+TRONG HỌC TẬP VỚI MÔ HÌNH NGÔN NGỮ LỚN</strong></p>
+<p>Họ và tên: Nguyễn Anh Khoa</p>
+<p>MSV: 26000657</p>
+<p>Lớp: Công nghệ kĩ thuật hạt nhân</p>
+<p>Môn học: QHT 13</p>
+<p>Giảng viên: TS. Hà Mỹ Linh</p>
+<p>Năm học: 2026 - 2027</p>
+</div><details class="toc" open><summary>Mục lục bài 3</summary><ul><li><a href="#phan-1">1. MỤC TIÊU VÀ PHƯƠNG PHÁP THỰC HIỆN</a></li><li><a href="#phan-2">2. LỰA CHỌN NHIỆM VỤ HỌC TẬP</a></li><li><a href="#phan-3">3. THIẾT KẾ 09 PROMPT</a></li><li><a href="#phan-4">ĐÁNH GIÁ KẾT QUẢ</a></li><li><a href="#phan-5">5. PHÂN TÍCH HIỆU QUẢ VÀ NGUYÊN TẮC THIẾT KẾ PROMPT</a></li><li><a href="#phan-6">6. KẾT LUẬN</a></li></ul></details><h2 id="phan-1">1. MỤC TIÊU VÀ PHƯƠNG PHÁP THỰC HIỆN</h2>
+<h3 class="unnumbered" id="mục-tiêu">1.1. Mục tiêu</h3>
+<ul>
+<li><p>Xây dựng 09 prompt cho 03 nhiệm vụ học tập, mỗi nhiệm vụ có ba mức độ.</p></li>
+<li><p>So sánh kết quả theo độ đúng trọng tâm, độ rõ ràng, độ sâu, tính phù hợp với người học và khả năng kiểm chứng.</p></li>
+<li><p>Đề xuất nguyên tắc viết prompt để hỗ trợ học tập hiệu quả, tránh phụ thuộc hoàn toàn vào câu trả lời của AI.</p></li>
+</ul>
+<h3 class="unnumbered" id="quy-trình">1.2. Quy trình</h3>
+<p>Quy trình thực hiện gồm: (1) xác định nhiệm vụ và người đọc; (2) viết prompt cơ bản; (3) bổ sung bối cảnh, phạm vi và định dạng để tạo prompt cải tiến; (4) thêm vai trò, ví dụ mẫu và yêu cầu tự kiểm tra ở prompt nâng cao; (5) chạy từng prompt trong cùng một công cụ AI; (6) lưu câu trả lời, chụp màn hình và đánh giá theo cùng một bộ tiêu chí.</p>
+<h2 id="phan-2">2. LỰA CHỌN NHIỆM VỤ HỌC TẬP</h2>
+<h3 class="unnumbered" id="nhiệm-vụ-1-tóm-tắt-tài-liệu-học-thuật">2.1. Nhiệm vụ 1 – Tóm tắt tài liệu học thuật</h3>
+<p>Đầu vào là tài liệu về neutrino. Đầu ra là bản tóm tắt ngắn, nêu vấn đề nghiên cứu, nội dung chính, kết quả và giới hạn; thuật ngữ chuyên ngành cần được giải thích vừa đủ.</p>
+<h3 class="unnumbered" id="nhiệm-vụ-2-giải-thích-khái-niệm-khó">2.2. Nhiệm vụ 2 – Giải thích khái niệm khó</h3>
+<p>Khái niệm được chọn là dao động neutrino: hiện tượng neutrino có thể chuyển đổi giữa các trạng thái hương vị khi truyền đi. Đây là nội dung phù hợp để kiểm tra khả năng giải thích nhiều tầng, từ trực giác đến mô tả vật lý.</p>
+<h3 class="unnumbered" id="nhiệm-vụ-3-tạo-câu-hỏi-ôn-tập">2.3. Nhiệm vụ 3 – Tạo câu hỏi ôn tập</h3>
+<p>Yêu cầu AI tạo câu hỏi ôn tập về neutrino và vật lý hạt nhân, có phân cấp độ khó và đáp án giải thích. Nhiệm vụ này đánh giá khả năng tạo tài liệu tự học thay vì chỉ trình bày kiến thức.</p>
+<h2 id="phan-3">3. THIẾT KẾ 09 PROMPT</h2>
+<h3 class="unnumbered" id="nhiệm-vụ-1-tóm-tắt-tài-liệu">3.1. Nhiệm vụ 1: Tóm tắt tài liệu</h3>
+<p><strong>Prompt 1A – Cơ bản</strong></p>
+<blockquote>
+<p>Hãy tóm tắt tài liệu sau về neutrino: [dán nội dung tài liệu].</p>
+</blockquote>
+<p><strong>Prompt 1B – Cải tiến</strong></p>
+<blockquote>
+<p>Hãy tóm tắt tài liệu về neutrino được cung cấp dưới đây trong khoảng 250–300 từ. Trình bày theo bốn mục: vấn đề nghiên cứu, kiến thức hoặc phương pháp chính, kết quả quan trọng, kết luận và giới hạn. Giải thích ngắn các thuật ngữ khó; không thêm thông tin không có trong tài liệu. Nếu tài liệu không nêu rõ một nội dung, hãy ghi 'không được đề cập'.</p>
+</blockquote>
+<p><strong>Prompt 1C – Nâng cao</strong></p>
+<blockquote>
+<p>Bạn là trợ giảng Vật lý hạt nhân, đang hỗ trợ sinh viên năm nhất đọc tài liệu khoa học. Hãy phân tích tài liệu về neutrino được cung cấp theo cấu trúc: (1) câu hỏi trung tâm; (2) bối cảnh và phương pháp; (3) 3–5 phát hiện hoặc luận điểm then chốt; (4) ý nghĩa vật lý; (5) hạn chế và điều chưa thể kết luận. Sau đó viết bản tóm tắt 250–300 từ và lập bảng thuật ngữ gồm thuật ngữ, giải thích dễ hiểu, vai trò trong tài liệu. Chỉ sử dụng thông tin có căn cứ trong văn bản; đánh dấu rõ suy luận của bạn và không tự tạo số liệu hay trích dẫn.</p>
+</blockquote>
+<h3 class="unnumbered" id="nhiệm-vụ-2-giải-thích-dao-động-neutrino">3.2. Nhiệm vụ 2: Giải thích dao động neutrino</h3>
+<p><strong>Prompt 2A – Cơ bản</strong></p>
+<blockquote>
+<p>Dao động neutrino là gì? Hãy giải thích.</p>
+</blockquote>
+<p><strong>Prompt 2B – Cải tiến</strong></p>
+<blockquote>
+<p>Hãy giải thích dao động neutrino cho sinh viên năm nhất ngành kỹ thuật. Trình bày theo thứ tự: định nghĩa, nguyên nhân vật lý, một ví dụ trực quan, ý nghĩa thực nghiệm. Dùng ngôn ngữ dễ hiểu, giải thích các thuật ngữ như trạng thái hương vị và trạng thái khối lượng; tránh dùng công thức nếu chưa cần thiết.</p>
+</blockquote>
+<p><strong>Prompt 2C – Nâng cao</strong></p>
+<blockquote>
+<p>Bạn là giảng viên Vật lý hạt nhân đang giảng cho sinh viên năm nhất. Hãy dạy khái niệm dao động neutrino theo ba tầng: (1) trực giác bằng phép tương tự và nêu rõ giới hạn của phép tương tự; (2) giải thích vật lý về sự khác nhau giữa trạng thái hương vị và trạng thái khối lượng, cùng vai trò của sự trộn neutrino; (3) trình bày định tính vì sao xác suất phát hiện từng loại neutrino thay đổi theo quãng đường và năng lượng. Cuối bài, đưa một ví dụ minh họa không dùng số liệu giả, nêu hai hiểu lầm thường gặp và đặt ba câu hỏi kiểm tra mức độ hiểu. Nếu có điểm nào cần điều kiện hoặc mô hình cụ thể, hãy nói rõ thay vì khẳng định tuyệt đối.</p>
+</blockquote>
+<h3 class="unnumbered" id="nhiệm-vụ-3-tạo-câu-hỏi-ôn-tập-1">3.3. Nhiệm vụ 3: Tạo câu hỏi ôn tập</h3>
+<p><strong>Prompt 3A – Cơ bản</strong></p>
+<blockquote>
+<p>Hãy tạo 10 câu hỏi ôn tập về neutrino và vật lý hạt nhân.</p>
+</blockquote>
+<p><strong>Prompt 3B – Cải tiến</strong></p>
+<blockquote>
+<p>Tạo 10 câu hỏi ôn tập về neutrino và vật lý hạt nhân cho sinh viên năm nhất. Có 4 câu nhận biết, 4 câu thông hiểu và 2 câu vận dụng. Kết hợp trắc nghiệm và tự luận ngắn. Cung cấp đáp án ở cuối, kèm giải thích ngắn cho từng câu.</p>
+</blockquote>
+<p><strong>Prompt 3C – Nâng cao</strong></p>
+<blockquote>
+<p>Bạn là giảng viên thiết kế bộ câu hỏi ôn tập cho sinh viên năm nhất ngành Công nghệ kĩ thuật hạt nhân. Hãy tạo 12 câu hỏi về neutrino và kiến thức vật lý hạt nhân nền tảng, chia thành ba mức: 4 nhận biết, 4 thông hiểu, 4 vận dụng. Mỗi câu cần kiểm tra một mục tiêu kiến thức riêng, tránh lặp ý và tránh câu hỏi đánh đố. Có ít nhất hai câu yêu cầu giải thích hiện tượng hoặc liên hệ ứng dụng khoa học. Trình bày bảng gồm: mã câu, mức độ, câu hỏi, đáp án, giải thích và kiến thức cần ôn. Cuối cùng, tự rà soát để bảo đảm đáp án nhất quán với câu hỏi; nếu nội dung vượt quá kiến thức nhập môn, hãy ghi chú.</p>
+</blockquote>
+<h2 id="phan-4">ĐÁNH GIÁ KẾT QUẢ</h2>
+<h3 class="unnumbered" id="nhận-xét">4.1. Nhận xét</h3>
+<div tabindex="0" role="region" aria-label="Bảng báo cáo, có thể cuộn ngang" class="scroll-table"><table>
+
+<tbody>
+<tr class="odd">
+<td><strong>Tác vụ</strong></td>
+<td><strong>Cơ bản</strong></td>
+<td><strong>Cải tiến</strong></td>
+<td><strong>Nâng cao</strong></td>
+</tr>
+<tr class="even">
+<td>Tóm tắt</td>
+<td>Ý chính thường được nêu nhưng bố cục và độ dài chưa ổn định.</td>
+<td>Có cấu trúc, đối tượng đọc và giới hạn độ dài.</td>
+<td>Có thêm thuật ngữ, phần chưa được đề cập và ràng buộc bám nguồn.</td>
+</tr>
+<tr class="odd">
+<td>Giải thích</td>
+<td>Định nghĩa khái quát, chiều sâu chưa được kiểm soát.</td>
+<td>Mạch lạc hơn nhờ trình tự và đối tượng cụ thể.</td>
+<td>Nhiều tầng giải thích, cảnh báo hiểu lầm và rà soát giới hạn.</td>
+</tr>
+<tr class="even">
+<td>Câu hỏi</td>
+<td>Có câu hỏi và đáp án nhưng độ khó có thể không đồng đều.</td>
+<td>Có số lượng, mức độ và phạm vi rõ.</td>
+<td>Có mẫu đầu ra, yêu cầu dữ kiện và định hướng ôn tập.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="unnumbered" id="minh-chứng-thử-nghiệm">4.2. Minh chứng thử nghiệm</h3>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image1.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image1.png" alt="Minh chứng bài 3 · ảnh 1" loading="lazy"></a><em><br />
+Hình 1A. Kết quả thử nghiệm nhiệm vụ tóm tắt tài liệu</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image2.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image2.png" alt="Minh chứng bài 3 · ảnh 2" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image3.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image3.png" alt="Minh chứng bài 3 · ảnh 3" loading="lazy"></a></p>
+<p><em>Hình 1B. Kết quả thử nghiệm nhiệm vụ tóm tắt tài liệu</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image4.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image4.png" alt="Minh chứng bài 3 · ảnh 4" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image5.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image5.png" alt="Minh chứng bài 3 · ảnh 5" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image6.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image6.png" alt="Minh chứng bài 3 · ảnh 6" loading="lazy"></a></p>
+<p><em>Hình 1C. Kết quả thử nghiệm nhiệm vụ tóm tắt tài liệu</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image7.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image7.png" alt="Minh chứng bài 3 · ảnh 7" loading="lazy"></a> <a class="proof" href="../../assets/images/projects/task-03/media/image8.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image8.png" alt="Minh chứng bài 3 · ảnh 8" loading="lazy"></a><em><br />
+Hình 2A. Kết quả thử nghiệm giải thích dao động neutrino .</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image9.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image9.png" alt="Minh chứng bài 3 · ảnh 9" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image10.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image10.png" alt="Minh chứng bài 3 · ảnh 10" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image11.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image11.png" alt="Minh chứng bài 3 · ảnh 11" loading="lazy"></a></p>
+<p><em>Hình 2B. Kết quả thử nghiệm giải thích dao động neutrino .</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image12.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image12.png" alt="Minh chứng bài 3 · ảnh 12" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image13.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image13.png" alt="Minh chứng bài 3 · ảnh 13" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image14.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image14.png" alt="Minh chứng bài 3 · ảnh 14" loading="lazy"></a></p>
+<p><em>Hình 2C. Kết quả thử nghiệm giải thích dao động neutrino .</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image15.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image15.png" alt="Minh chứng bài 3 · ảnh 15" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image16.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image16.png" alt="Minh chứng bài 3 · ảnh 16" loading="lazy"></a><em><br />
+Hình 3A. Kết quả thử nghiệm tạo câu hỏi ôn tập .</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image17.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image17.png" alt="Minh chứng bài 3 · ảnh 17" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image18.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image18.png" alt="Minh chứng bài 3 · ảnh 18" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image19.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image19.png" alt="Minh chứng bài 3 · ảnh 19" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image20.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image20.png" alt="Minh chứng bài 3 · ảnh 20" loading="lazy"></a><em><br />
+Hình 3B. Kết quả thử nghiệm tạo câu hỏi ôn tập .</em></p>
+<p><a class="proof" href="../../assets/images/projects/task-03/media/image21.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image21.png" alt="Minh chứng bài 3 · ảnh 21" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image22.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image22.png" alt="Minh chứng bài 3 · ảnh 22" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image23.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image23.png" alt="Minh chứng bài 3 · ảnh 23" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image24.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image24.png" alt="Minh chứng bài 3 · ảnh 24" loading="lazy"></a><a class="proof" href="../../assets/images/projects/task-03/media/image25.png" target="_blank" rel="noopener"><img src="../../assets/images/projects/task-03/media/image25.png" alt="Minh chứng bài 3 · ảnh 25" loading="lazy"></a><em><br />
+Hình 3C. Kết quả thử nghiệm tạo câu hỏi ôn tập .</em></p>
+<h2 id="phan-5">5. PHÂN TÍCH HIỆU QUẢ VÀ NGUYÊN TẮC THIẾT KẾ PROMPT</h2>
+<h3 class="unnumbered" id="những-yếu-tố-làm-prompt-hiệu-quả">5.1. Những yếu tố làm prompt hiệu quả</h3>
+<ul>
+<li><p>Mục tiêu cụ thể: nêu rõ cần tóm tắt, giải thích, so sánh hay tạo câu hỏi.</p></li>
+<li><p>Bối cảnh và đối tượng: cho biết người đọc là sinh viên năm nhất hay người đã có nền tảng chuyên môn.</p></li>
+<li><p>Phạm vi và giới hạn: xác định chủ đề, độ dài, mức độ kiến thức và nội dung không được tự suy diễn.</p></li>
+<li><p>Định dạng đầu ra: yêu cầu đề mục, bảng, danh sách hoặc đáp án giải thích để dễ sử dụng.</p></li>
+<li><p>Tiêu chí chất lượng: yêu cầu phân biệt dữ kiện với suy luận, nêu điểm chưa chắc chắn và không bịa nguồn.</p></li>
+<li><p>Lặp và hiệu chỉnh: đọc kết quả, chỉ ra phần thiếu hoặc sai, sau đó yêu cầu AI sửa đúng trọng tâm.</p></li>
+</ul>
+<h3 class="unnumbered" id="quy-trình-sử-dụng-ai-an-toàn-và-có-trách-nhiệm">5.2. Quy trình sử dụng AI an toàn và có trách nhiệm</h3>
+<ul>
+<li><p>Ưu tiên tài liệu học thuật, giáo trình hoặc nguồn chính thống; cung cấp nội dung nguồn khi cần tóm tắt.</p></li>
+<li><p>Kiểm tra định nghĩa, công thức, đơn vị, số liệu và tài liệu tham khảo bằng nguồn độc lập.</p></li>
+<li><p>Không sử dụng nguyên văn câu trả lời chưa kiểm chứng như kết luận của bản thân.</p></li>
+<li><p>Không nhập dữ liệu cá nhân hoặc tài liệu nhạy cảm vào công cụ khi chưa rõ chính sách dữ liệu.</p></li>
+<li><p>Ghi rõ công cụ AI đã sử dụng và tuân thủ quy định của giảng viên về việc dùng AI.</p></li>
+</ul>
+<h2 id="phan-6">6. KẾT LUẬN</h2>
+<p>Qua bài thực hành, có thể thấy chất lượng prompt được cải thiện khi người dùng xác định rõ mục tiêu, đối tượng, phạm vi, định dạng và tiêu chí đánh giá. Prompt cơ bản phù hợp với nhu cầu nhanh; prompt cải tiến phù hợp cho nhiệm vụ học tập có cấu trúc; prompt nâng cao hữu ích khi cần phân tích sâu hoặc tạo tài liệu ôn tập có kiểm soát. Tuy nhiên, prompt dài không mặc nhiên tốt hơn và câu trả lời của AI không mặc nhiên chính xác.</p>
+<p>Đối với sinh viên khối kỹ thuật, AI nên được xem là công cụ hỗ trợ đọc hiểu, gợi ý và tự kiểm tra. Người học vẫn phải chủ động đối chiếu kiến thức với giáo trình và nguồn khoa học đáng tin cậy, đồng thời chịu trách nhiệm về nội dung cuối cùng của báo cáo.</p>
+</article>
           <nav class="pager" aria-label="Chuyển bài">
             <a href="task-02.html">← Bài trước</a><a href="task-04.html">Bài tiếp →</a>
           </nav>
