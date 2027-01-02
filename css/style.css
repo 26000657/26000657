@@ -718,3 +718,29 @@ html:has(#report-menu[open]){overflow:hidden}
 @media (max-width: 600px) {
   .profile { justify-content: center; }
 }
+
+/* A9 — Blue Scientific Pastel, shared visual theme */
+body { background:#d8e9fb; color:#082b50; }
+#site { --bg:#e5f1ff; --ink:#082b50; --muted:#365571; --a:#185da4; --b:#397bc3; --line:#b3cde8; --grid:#5793d212; background:var(--bg); }
+.hero { background:radial-gradient(ellipse at 80% 45%,#a8cef4 0%,transparent 65%),linear-gradient(145deg,#f6fbff,#d9eaff); }
+.art { background:radial-gradient(circle,#a8cef480,transparent 70%); }
+.avatar { border-color:#185da4; box-shadow:0 0 0 6px #e5f1ff,0 0 0 8px #5793d2,0 0 35px #5793d255; }
+.node { --t:#185da4 !important; background:#f5faff; box-shadow:0 3px 12px #185da433; }
+.node span { color:white; }
+.node:hover,.node:focus-visible { outline-color:#082b50; }
+.sky { filter:drop-shadow(0 0 1px #185da4); }
+.cta { background:#185da4;color:white; }
+.card,.project-item,#projects .card { background:#f8fbff; color:var(--ink); border-color:var(--line); box-shadow:0 4px 16px #185da40d; }
+#projects .card:hover,.project-item:hover { background:#d6eaff; box-shadow:0 6px 20px #185da422; border-color:#5793d2; }
+:is(header,footer) nav a,.more,.flex a:not(.cta),.listing .back-link a { background:#f4f9ff;border-color:#a8c5e5;color:#082b50; }
+header nav a[aria-current] { background:#c8e0fa;color:#082b50; }
+.personal-quote { color:#185da4; }
+.reading main { background:linear-gradient(180deg,#dcecff,#f6faff 420px); color:#082b50; --ink:#082b50; --a:#185da4; --muted:#365571; --line:#b3cde8; }
+.reading .page > h1 { background:linear-gradient(135deg,#082b50,#185da4);color:white;padding:clamp(20px,4vw,38px);border-radius:16px;max-width:none; }
+.reading .report { color:#203b55; }
+.report h2 { color:#082b50;border-color:#b3cde8; }
+.pdf-box { background:#dcecff;border:1px solid #b3cde8; }
+.jump-button { background:#185da4;color:white;border-color:#a8cef4; }
+.jump-head { background:#082b50; }
+.jump-button:hover { background:#082b50; }
+:focus-visible { outline-color:#185da4; }
